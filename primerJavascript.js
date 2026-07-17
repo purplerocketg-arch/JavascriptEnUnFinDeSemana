@@ -1,0 +1,17 @@
+console.log('Hola Time of Software');
+console.log('Bienvenido al libro aprender JavaScript en un fin de semana');
+console.log('linea 3 que se muestra en la consola');
+console.log('linea 4 que se muestra en la consola');
+let texto = 'Aqui declare la primer variable de texto';
+console.log(texto);
+texto = 'Aqui cambie el valor de la variable de texto';
+console.log(texto);
+let nombre = 'Pedro';
+console.log(`Mi nombre es ${nombre}`);
+console.log('He dicho que mi nombre es',nombre);
+let texto1 = 'texto 1';
+let texto2 = 'texto 2';
+console.log(texto1,texto2);
+let edad = '30';
+console.log('Mi edad es de %s años',edad);
+console.log('Mi edad es de %s años y soy de %s eso esta en el estado de %s en %s',edad,'La Paz','Baja California Sur','Mexico');
